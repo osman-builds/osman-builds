@@ -6,7 +6,7 @@
 
 *AI-Native Systems & DevOps Engineer · Full-Stack Web, Mobile Security & Cloud CI/CD*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-f59e0b?style=flat-square)](https://osman.dev.mysubshield.me/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-osman.dev.mysubshield.me-f59e0b?style=flat-square)](https://osman.dev.mysubshield.me)
 [![Email](https://img.shields.io/badge/Gmail-abdullahiosman6543%40gmail.com-10b981?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullahiosman6543@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-osman--builds-181717?style=flat-square&logo=github)](https://github.com/osman-builds)
 
